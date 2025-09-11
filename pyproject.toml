@@ -1,0 +1,18 @@
+[project]
+name = "globalconfig"
+version = "0.0.0"
+description = "Configuration management package for python."
+keywords = ["config"]
+authors = [
+    {name = "Insider Technologies", email = "contact@insidertechnologies.org"}
+]
+requires-python = ">=3.12"
+dependencies = []
+readme = "readme.md"
+license_files = ["license.md"]
+
+[project.urls]
+Homepage = ""
+Documentation = ""
+Changelog = ""
+Repository = "https://github.com/Insider-Technologies/GlobalConfig_python"

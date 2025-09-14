@@ -3,8 +3,8 @@ class ConfigurationManager:
         self.config = {}
 
     def load(self, file, loader):
-        with open(location, 'r') as file:
-            tokens = loader(file)
+        with open(file, 'r') as resource:
+            tokens = loader(resource)
         self.config.update(tokens)
 
     def get(self, key):
